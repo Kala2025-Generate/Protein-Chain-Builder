@@ -1,0 +1,10 @@
+[server]
+maxUploadSize = 200
+maxMessageSize = 200
+
+[theme]
+base = "light"
+primaryColor = "#007bff"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8f9fa"
+textColor = "#262730"
